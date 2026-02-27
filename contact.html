@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Bienvenu</title>
+	<!-- c'est le lien qui permet de connecter la page html avec la page css! -->
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<!-- le lien ici sert à mettre une icon sur ta page! -->
+	<link rel="shortcut icon" href="logo.jpg">
+	<!-- c'est le lien qui permet de relier la page html avec la page JavaScript! -->
+</head>
+<body>
+	<header>
+		<!-- c'est le titre principal,un seul titre principal par page -->
+		<h1>Bienvenue dans notre Boutique</h1>
+		<!-- les liens qui nous permet de naviguer dans les differentes pages! -->
+	
+		<nav class="lien">
+			<a href="index.html">Accueil</a>
+			<a href="boutique.html">Galerie</a>
+			<a href="service.html">service</a>
+			<a href="contact.html">Contact</a>
+			<a href="apropos.html">apropos</a>
+		</nav>
+	</header >
+		
+		
+	
+			
+	<section class="contact-section">
+    <h2>Contactez-Nous</h2>
+    <p>Nous vous répondrons dans les plus brefs délais.</p>
+
+    <form class="contact-form">
+
+        <div class="form-group">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Adresse Email</label>
+            <input type="email" id="email" name="email" placeholder="Votre email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="+243 900 000 000">
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-contact">Envoyer le message</button>
+
+    </form>
+</section>
+
+
+
+<!-- les piends de la pqge! -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Description -->
+        <div class="footer-section">
+            <h3>Boutique d’Habillement</h3>
+            <p>
+                Nous vous proposons des vêtements modernes et élégants
+                pour homme et femme. Qualité, style et confort garantis.
+            </p>
+        </div>
+
+        <!-- Liens rapides -->
+        <div class="footer-section">
+            <h3>Liens rapides</h3>
+            <ul>
+            <li><a href="index.html">Accueil</a> </li>
+			<li><a href="boutique.html">Galerie</a></li>
+			<li><a href="service.html">service</a></li>
+			<li><a href="contact.html">Contact</a></li>
+			<li><a href="apropos.html">apropos</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>Email : contact@boutique.com</p>
+            <p>Téléphone : +243 900 000 000</p>
+            <p>Kisangani, RDC</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Boutique d’Habillement - Tous droits réservés</p>
+    </div>
+</footer>
+
+</body>
+</html>
